@@ -1,0 +1,50 @@
+﻿<Solution>
+  <Project Path="../10.ders ana/10.ders ana.csproj" Id="bb6e3a6f-52e8-439f-b328-da100b28bd75" />
+  <Project Path="../10.ders/10.ders.csproj" Id="197286b2-7bf1-44fc-9c95-5d8cf67a53e0" />
+  <Project Path="../11.ders sınıf/11.ders sınıf.csproj" Id="de689300-0164-4da1-9bfc-4a2357c65d99" />
+  <Project Path="../11.ders/11.ders.csproj" Id="a0990d23-858f-4136-8f33-2b2797dccc05" />
+  <Project Path="../12.ders sınıf/12.ders sınıf.csproj" Id="eafc4177-935e-47bd-b8b3-3609de7cbc1e" />
+  <Project Path="../12.ders/12.ders.csproj" Id="82bc2fe3-cf7e-40eb-9497-d4b6553515d5" />
+  <Project Path="../14.ders Sınıf/14.ders Sınıf.csproj" Id="f784a1bc-5558-424d-9bbd-e6ae5388f35f" />
+  <Project Path="../14.Ders/14.Ders.csproj" Id="eecab238-b437-4fc9-bf18-95ce6a072454" />
+  <Project Path="../15.ders sınıf/15.ders sınıf.csproj" Id="aecb13dd-0cbe-4167-9ee5-61101cf2da2d" />
+  <Project Path="../15.ders/15.ders.csproj" Id="c2f75b0f-d18c-478b-b598-56e990c32f48" />
+  <Project Path="../16.ders Sınıf/16.ders Sınıf.csproj" Id="15088471-891b-4c7a-8785-7a2cf9d0dafe" />
+  <Project Path="../16.derss/16.derss.csproj" Id="847144c5-c6c2-4580-91d5-9da441ce6ded" />
+  <Project Path="../18.Ders Parameter Modificer ref/18.Ders Parameter Modificer ref.csproj" Id="eb43d47a-284a-4604-bd57-3394e4e26a17" />
+  <Project Path="../18.ders Parameter Modifier ref sınıf/18.ders Parameter Modifier ref sınıf.csproj" Id="01f3f49c-012b-4ff3-9548-4e7a7815d258" />
+  <Project Path="../19.ders  Parameter Modifiers out sınıf/19.ders  Parameter Modifiers out sınıf.csproj" Id="6818496e-0dfa-4753-97a3-ad6a377abb61" />
+  <Project Path="../19.ders Parameter Modifier out/19.ders Parameter Modifier out.csproj" Id="c52281c1-2a46-4f5f-97f2-366985595073" />
+  <Project Path="../20. ders Parameter Modifiers  Sınıf/20. ders Parameter Modifiers  Sınıf.csproj" Id="607d1281-8d8c-4a5a-ab84-813e87d9055f" />
+  <Project Path="../20.ders Parameter Modifiers/20.ders Parameter Modifiers.csproj" Id="cbae808a-347a-4d0a-a416-f85e0b2a3ea9" />
+  <Project Path="../21.ders Ref Returns/21.ders Ref Returns.csproj" Id="31e71f65-13c8-4251-aa2c-36cbc9dce2f8" />
+  <Project Path="../22.ders/22.ders.csproj" Id="d6640cc7-b5a9-4e6c-976d-01fb851295e7" />
+  <Project Path="../23.ders/23.ders.csproj" Id="bd71645f-d04f-4609-8d00-1f4e7d103904" />
+  <Project Path="../24.ders/24.ders.csproj" Id="99c8b7be-62f2-4666-96d1-ccce66e860db" />
+  <Project Path="../27.ders ödev/27.ders ödev.csproj" Id="791431d6-3969-4458-8e6a-e06b0553c916" />
+  <Project Path="../28.ders Type Conversion/28.ders Type Conversion.csproj" Id="f436352f-ffe1-49fa-98b9-dd4be7a98d34" />
+  <Project Path="../29.ders Constructor Main/29.ders Constructor Main.csproj" Id="0f94d36c-6ba5-42e6-9dbf-2744dfeb4646" />
+  <Project Path="../29.ders Constructor/29.ders Constructor Sınıf.csproj" Id="f59c66d7-8a64-445c-aa55-8a4171878126" />
+  <Project Path="../30.ders Properties  Indexers ana/30.ders Properties  Indexers ana.csproj" Id="c3c7c44c-9dc3-41c7-8268-3988ada3ddde" />
+  <Project Path="../30.ders Properties and Indexers Sınıf/30.ders Properties and Indexers Sınıf.csproj" Id="a7df0771-33b6-462c-b7e3-29bf8058dcbb" />
+  <Project Path="../31.ders Inheritance ,Hiding Overriding ana/31.ders Inheritance ,Hiding Overriding ana.csproj" Id="9eeb786d-a71f-4b2e-a683-8ad672334e85" />
+  <Project Path="../31.ders Inheritance ,Hiding Overriding Sınıf/31.ders Inheritance ,Hiding Overriding Sınıf.csproj" Id="1e871937-5a88-4e22-ad9e-93df40572b95" />
+  <Project Path="../32.ders Abstract Classes And Interfaces main/32.ders Abstract Classes And Interfaces main.csproj" Id="2f145a96-1e97-42cb-98f1-d213c228feb3" />
+  <Project Path="../32.ders Abstract Classes And Interfaces Sınıf/32.ders Abstract Classes And Interfaces Sınıf.csproj" Id="df293845-dd09-4dbc-a4d5-90112bf18b30" />
+  <Project Path="../33.ders Namespaces/33.ders Namespaces.csproj" Id="b1cbe18b-7b8a-431a-8e53-a5ef1e3218c5" />
+  <Project Path="../4-Operatorler/4-Operatorler.csproj" />
+  <Project Path="../5.ders/5.ders.csproj" Id="91809d1f-2396-4122-b20c-27d912c71382" />
+  <Project Path="../6.ders/6.ders.csproj" Id="bcd2c913-e005-4c4e-9d35-f32d82472715" />
+  <Project Path="../7.ders/7.ders.csproj" Id="260ca126-d2c5-41fe-9760-14bdb7887932" />
+  <Project Path="../8.ders/8.ders.csproj" Id="4d61842f-0b82-4170-bb72-e6da66848652" />
+  <Project Path="../9.ders/9.ders.csproj" Id="78487f71-6755-4203-89bd-bb0b7bd3d17a" />
+  <Project Path="../C#kursu/C#kursu.csproj" />
+  <Project Path="../ConsolClassÖrneği/ConsolClassÖrneği.csproj" />
+  <Project Path="../ders 13 sınıf/ders 13 sınıf.csproj" Id="869f2d4c-214d-4178-95fb-6e01aca5376c" />
+  <Project Path="../Ders 13 ödev/Ders 13 ödev.csproj" Id="06190abd-4e0c-4f64-984e-fd5cc20ba5de" />
+  <Project Path="../ders 17 Parametre Modifiers/ders 17 Parametre Modifiers.csproj" Id="494e1179-b0ec-4416-9281-6b59dd75ddda" />
+  <Project Path="../ders 17 sınıf  Parametre Modifiers/ders 17 sınıf  Parametre Modifiers.csproj" Id="c5fceaaa-ecdd-403c-be68-eb7a7bc34d1d" />
+  <Project Path="../ders 25/ders 25.csproj" Id="bec202be-88d6-4c46-bda5-e7bb2a6c8634" />
+  <Project Path="../ders26 ödev/ders26 ödev.csproj" Id="5c6524c1-0cc1-47b0-9871-a87ee4c6c34d" />
+  <Project Path="../VariablesÖrneği/VariablesÖrneği.csproj" />
+</Solution>

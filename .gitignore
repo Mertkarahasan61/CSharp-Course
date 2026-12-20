@@ -1,0 +1,11 @@
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.bak
+*.userosscache
+*.sln.docstates
+TestResults/
+.env
+.env.*

@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>_30.ders_Properties__Indexers_ana</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <StartupObject>_30.ders_Properties__Indexers_ana.Program9</StartupObject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\30.ders Properties and Indexers Sınıf\30.ders Properties and Indexers Sınıf.csproj" />
+  </ItemGroup>
+
+</Project>
